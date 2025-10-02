@@ -12,4 +12,4 @@ Users can **drag colored balls** into **matching colored containers**.
 
 Here is a demo of the widget:
 
-![Physics Widget Demo](demofile/demo.gif)
+![Physics Widget Demo](demofile/demoo.gif)
