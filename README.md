@@ -1,16 +1,15 @@
-# drag_and_drop
+## 🏆 Challenge 2: Interactive Physics Widget
 
-A new Flutter project.
+This is a small Flutter widget simulating a mini physics game.  
+Users can **drag colored balls** into **matching colored containers**.  
 
-## Getting Started
+### Features:
+- Draggable colored balls (at least 3 colors)  
+- Matching colored drop targets/containers  
+- Visual feedback while dragging  
+- Success state when correct matches are made  
+- Handles both correct and incorrect drops  
 
-This project is a starting point for a Flutter application.
+Here is a demo of the widget:
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![Physics Widget Demo](demofile/demo.gif)
